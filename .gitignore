@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.jsonl
+coverage/
+data/
+node_modules/
+.DS_Store
+*.swp

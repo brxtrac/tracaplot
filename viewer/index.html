@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read-only view of grounded TRACaPlot community memory in OriginTrail DKG.">
+  <title>TRACaPlot Memory Trail</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div>
+      <p class="eyebrow">OriginTrail DKG community memory</p>
+      <h1>Follow what<br>your community learned.</h1>
+      <p class="intro">Answers, agreements, signals, and milestones. Structured, sourced, reusable.</p>
+    </div>
+    <div class="graph-stamp">
+      <span>Live graph</span>
+      <strong id="graph-name">connecting…</strong>
+    </div>
+  </header>
+
+  <main>
+    <nav class="filters" aria-label="Filter memory by kind">
+      <button class="active" data-kind="">All memory</button>
+      <button data-kind="qa">Answers</button>
+      <button data-kind="decision">Agreements</button>
+      <button data-kind="announcement">Signals</button>
+      <button data-kind="timeline">Trail markers</button>
+      <button data-kind="note">Insights</button>
+    </nav>
+
+    <section class="memory-shell" aria-labelledby="memory-heading">
+      <div class="section-label">
+        <h2 id="memory-heading">Memory trail</h2>
+      <p id="memory-status" role="status" aria-live="polite">Reading DKG community memory…</p>
+      </div>
+      <div id="memory-list" class="memory-list" aria-busy="true"></div>
+      <div class="pager">
+        <button id="previous" disabled>Previous</button>
+        <span id="page-number">Page 1</span>
+        <button id="next" disabled>Next</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Read-only view. Every card comes from TRACaPlot DKG community memory.</p>
+    <p>Teach privately in Telegram with <code>/teach question | answer</code>.</p>
+  </footer>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+[Unit]
+Description=TRACaPlot community memory bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/tracaplot
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node /root/tracaplot/bin/tracaplot.js
+Restart=always
+RestartSec=5
+# Keep logs out of chat; bot is silent by default
+StandardOutput=append:/root/tracaplot/tracaplot.log
+StandardError=append:/root/tracaplot/tracaplot.log
+
+[Install]
+WantedBy=multi-user.target

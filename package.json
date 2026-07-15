@@ -1,0 +1,31 @@
+{
+  "name": "tracaplot",
+  "version": "0.1.0",
+  "description": "Silent community memory agent for OriginTrail Telegram groups. Observes conversations, extracts structured artefacts, and publishes them to DKG v10 Context Graphs.",
+  "homepage": "https://github.com/brxtrac/tracaplot#readme",
+  "type": "module",
+  "bin": {
+    "tracaplot": "bin/tracaplot.js"
+  },
+  "scripts": {
+    "start": "node ./bin/tracaplot.js",
+    "viewer": "node ./viewer/server.js",
+    "demo": "node ./scripts/demo-publish.js",
+    "test": "node --test test/*.test.js",
+    "check": "npm test"
+  },
+  "keywords": [
+    "origintrail",
+    "dkg",
+    "dkg-v10",
+    "telegram",
+    "community-memory",
+    "context-graph",
+    "tracaplot"
+  ],
+  "author": "brxtrac",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.20.0"
+  }
+}
